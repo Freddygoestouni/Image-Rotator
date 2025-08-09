@@ -13,10 +13,10 @@ from PyQt5 import QtWidgets, QtGui, QtCore
 from PyQt5.QtWidgets import QWidget
 
 # User interface import
-from processing_interface import Ui_Form
+from image_rotator.ui.processing_interface import Ui_Form
 
 # Rotator library
-import rotator
+from image_rotator.logic import rotator
 
 class Interface(QWidget):
     '''Class for the window shown when application is processing images'''

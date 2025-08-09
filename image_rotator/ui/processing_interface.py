@@ -162,4 +162,4 @@ class Ui_Form(object):
         self.button_close.setToolTip(_translate("Form", "Close Application"))
         self.button_new.setToolTip(_translate("Form", "New Image Rotation"))
         self.button_cancel.setToolTip(_translate("Form", "Cancel/Reset"))
-import reasources_rc
+import image_rotator.resources.reasources_rc as reasources_rc

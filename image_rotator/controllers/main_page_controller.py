@@ -15,14 +15,14 @@ from PyQt5.QtWidgets import QWidget, QFileDialog
 from PyQt5.QtGui import QPixmap
 
 # User interface import
-from main_page_interface import Ui_Form
+from image_rotator.ui.main_page_interface import Ui_Form
 
 # Other application pages imports
-from processing_controller import display as display_processing
-from user_guide_controller import display as display_user_gude
+from image_rotator.controllers.processing_controller import display as display_processing
+from image_rotator.controllers.user_guide_controller import display as display_user_gude
 
 # Rotator library
-import rotator
+from image_rotator.logic import rotator
 
 # Stylesheet for a pressed button
 button_pressed = """

@@ -256,4 +256,4 @@ class Ui_Form(object):
 "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" color:#ffffff;\">Buttons in this application are light blue squares with rounded edges. Hovering over a button will provide more information on what it does. </span></p>\n"
 "<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; color:#ffffff;\"><br /></p>\n"
 "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" color:#ffffff;\">Once you have completed stage one of the process, a preview will appear on the right hand side. Here you can select any of the images and preview how it will look after the execution of the application. </span></p></body></html>"))
-import reasources_rc
+import image_rotator.resources.reasources_rc as reasources_rc

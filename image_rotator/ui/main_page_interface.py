@@ -664,4 +664,4 @@ class Ui_Form(object):
         self.button_close.setToolTip(_translate("Form", "Close Application"))
         self.button_minimise.setToolTip(_translate("Form", "Minimise Application"))
         self.button_user_guide.setToolTip(_translate("Form", "Open User Guide"))
-import reasources_rc
+import image_rotator.resources.reasources_rc as reasources_rc

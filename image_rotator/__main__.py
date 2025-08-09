@@ -36,7 +36,7 @@ from PyQt5 import QtWidgets, QtCore
 from PyQt5.QtWidgets import QApplication
 
 # User Interface Imports
-import main_page_controller
+from image_rotator.controllers import main_page_controller
 
 # Arguments of the execution
 parser = argparse.ArgumentParser()
